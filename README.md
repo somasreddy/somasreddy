@@ -68,18 +68,12 @@ I architect end-to-end automation that turns slow, flaky regression cycles into 
 
 | Project | Description | Tech |
 | :------ | :---------- | :--- |
+| [**TestFileGen PRO**](https://file-generator-pro.vercel.app/) | A browser-based tool for QA engineers & developers to generate, manipulate & validate test files across 20+ formats — including edge-case and corrupted payloads up to 2 GB. | HTML · CSS · JS |
 | [**LearnAutomationWithJava**](https://github.com/somasreddy/LearnAutomationWithJava) | A hands-on UI automation playground covering Selenium + Java core concepts and patterns. | Java · Selenium |
 | [**LearnAPIAutomation**](https://github.com/somasreddy/LearnAPIAutomation) | API test automation examples using Rest Assured — requests, assertions & validations. | Java · Rest Assured |
 | [**POMFrameWorkLatest**](https://github.com/somasreddy/POMFrameWorkLatest) | A maintainable Page Object Model framework with reusable utilities and reporting. | Java · TestNG |
 | [**expense-tracker**](https://github.com/somasreddy/expense-tracker) | Mobile-friendly expense app with auto-categorization, local-storage persistence & charts. | TypeScript |
 | [**jobIntelPlatform**](https://github.com/somasreddy/jobIntelPlatform) | A job-intelligence web platform exploring modern front-end & product engineering. | TypeScript |
-| [**LearnPython**](https://github.com/somasreddy/LearnPython) | Python fundamentals & scripting practice for test tooling and automation. | Python |
-
----
-
-## 📜 Certifications & Credentials
-
-> _Add your certifications here (e.g., **ISTQB Foundation Level**, cloud or tooling certs)._ I'll happily wire these up as badges once you share the exact titles and credential links.
 
 ---
 
