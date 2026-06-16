@@ -19,7 +19,7 @@
 
 I'm **Somasekhar V**, a **Senior QA Specialist / Senior QA Automation Engineer** with **9+ years** of hands-on experience building robust automation frameworks, designing test strategies, and shipping high-quality software. I turn flaky pipelines into reliable, scalable, end-to-end test suites.
 
-When I'm not hunting bugs, I create content and share what I learn on **YouTube**, **Medium**, and **Instagram** to help fellow testers level up.
+When I'm not hunting bugs, I create content and share what I learn on **Medium** and **Instagram** to help fellow testers level up.
 
 - 🔭 I architect end-to-end automation frameworks with **Java + Selenium + TestNG + QAF**
 - 🤖 I love **API testing** with Rest Assured, Postman & Newman, and **performance testing** with JMeter
@@ -59,7 +59,6 @@ When I'm not hunting bugs, I create content and share what I learn on **YouTube*
 
 ## 🌐 Connect With Me
 
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@somasreddy)
 [![Medium](https://img.shields.io/badge/Medium-Read-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@somasreddy)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/somasreddy)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/somasreddy)
@@ -94,7 +93,6 @@ When I'm not hunting bugs, I create content and share what I learn on **YouTube*
 
 ## 🤝 Let's Connect
 
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@somasreddy)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@somasreddy)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/somasreddy)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/somasreddy)
