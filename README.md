@@ -18,7 +18,7 @@
 
 <!-- ===== AT A GLANCE ===== -->
 <p>
-<img alt="Role" src="https://img.shields.io/badge/Senior%20QA%20Specialist-Software%20AG-1F6FEB?style=flat-square" />
+<img alt="Role" src="https://img.shields.io/badge/Senior%20QA%20Specialist-EscribaIG-1F6FEB?style=flat-square" />
 <img alt="Experience" src="https://img.shields.io/badge/Experience-9%2B%20years-8957E5?style=flat-square" />
 <img alt="Location" src="https://img.shields.io/badge/Based%20in-Bangalore%2C%20India-0E7C3F?style=flat-square" />
 <img alt="Focus" src="https://img.shields.io/badge/Focus-Test%20Architecture%20%26%20CI%20Quality%20Gates-FF6C37?style=flat-square" />
@@ -65,7 +65,7 @@ I architect end-to-end automation that turns slow, flaky regression cycles into 
 ## 🧭 How I Architect Quality
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["📋 Risk-based<br/>Test Strategy"] --> B["🧩 Framework<br/>Design"]
   B --> C["🤖 Automation<br/>UI · API"]
   C --> D["🚦 CI Quality<br/>Gates"]
@@ -144,7 +144,7 @@ flowchart LR
 <summary><b>🏗️ Framework architecture (in design)</b></summary>
 
 ```mermaid
-flowchart LR
+flowchart TD
   T["🧪 Test Layer<br/>UI · API · E2E specs"] --> C["🏗️ Framework Core<br/>pages · fixtures · utils · data"]
   C --> R["⚡ Execution<br/>parallel · sharded<br/>cross-browser"]
   R --> O["📊 Insights & CI<br/>Allure · traces<br/>GitHub Actions"]
