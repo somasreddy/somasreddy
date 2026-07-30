@@ -44,7 +44,7 @@
 
 ## 🙋‍♂️ About Me
 
-> **Senior QA Specialist & Automation Engineer** with **9+ years** of experience designing scalable test frameworks and embedding quality across the SDLC. Currently at **Software AG** (ex-**Cerner**), based in **Bangalore, India**.
+> **Senior QA Specialist & Automation Engineer** with **9+ years** of experience designing scalable test frameworks and embedding quality across the SDLC. Currently at **Escriba IG Tech Pvt Ltd** (ex-**Cerner**), based in **Bangalore, India**.
 
 I architect end-to-end automation that turns slow, flaky regression cycles into fast, reliable, CI-driven pipelines — and I share what I learn as a QA content creator.
 
