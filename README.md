@@ -18,7 +18,7 @@
 
 <!-- ===== AT A GLANCE ===== -->
 <p>
-<img alt="Role" src="https://img.shields.io/badge/Senior%20QA%20Specialist-EscribaIG-1F6FEB?style=flat-square" />
+<img alt="Role" src="https://img.shields.io/badge/Senior%20QA%20Specialist-Escriba IG-1F6FEB?style=flat-square" />
 <img alt="Experience" src="https://img.shields.io/badge/Experience-9%2B%20years-8957E5?style=flat-square" />
 <img alt="Location" src="https://img.shields.io/badge/Based%20in-Bangalore%2C%20India-0E7C3F?style=flat-square" />
 <img alt="Focus" src="https://img.shields.io/badge/Focus-Test%20Architecture%20%26%20CI%20Quality%20Gates-FF6C37?style=flat-square" />
